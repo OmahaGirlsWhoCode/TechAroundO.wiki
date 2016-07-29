@@ -10,10 +10,10 @@ And copy the url.
 
 <img src="assets/codesters-link.png">
 
-Then create a [new branch](How-to-make-branches.md).  On the Games page, substitute in your new url for the existing url.
+Then create a [new branch](How-to-make-branches).  On the Games page, substitute in your new url for the existing url.
 
 
-And add a [pull request](How-to-make-a-pull-request.md) for someone to review your new game.
+And add a [pull request](How-to-make-a-pull-request) for someone to review your new game.
 
 
 Before the instructors merge the request, they will grab your code and add it to a new project on the `OmahaGirlsWhoCode` teacher account on codesters.  Then they will update the link to the teacher account repository.  For safe keeping. :)
